@@ -11,8 +11,8 @@ A console-based Movie Ticket Management System developed using Java, JDBC and My
 ## Features & Progress
 
 ### 1. User Management
-- [ ] Register user
-- [ ] Generate unique user ID
+- ✅ Register user
+- ✅ Generate unique user ID
 - [ ] Login
 - [ ] View user details
 - [ ] Update user details

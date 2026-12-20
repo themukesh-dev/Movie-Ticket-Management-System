@@ -1,0 +1,24 @@
+# Compiled Java files
+*.class
+
+# VS Code
+.vscode/
+
+# IDE files
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# Logs
+*.log
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
