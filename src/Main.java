@@ -10,7 +10,16 @@ class Main
         // System.out.println();
         // um.Login();
         // um.UpdateUser();
-        um.DeleteUser();
+        // um.DeleteUser();
+
+        MovieManagement mm = new MovieManagement();
+        // mm.LoginAdmin();
+        // mm.movieAdd();
+        // mm.disMov();
+        // mm.updateMovie();
+        // mm.SearchMov();
+        // mm.DeleteMov();
+
 
     }
     

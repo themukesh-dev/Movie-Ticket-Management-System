@@ -19,11 +19,12 @@ A console-based Movie Ticket Management System developed using Java, JDBC and My
 - ✅ Delete user
 
 ### 2. Movie Management (Admin)
-- [ ] Add movie
-- [ ] View all movies
-- [ ] Search movie
-- [ ] Update movie details
-- [ ] Delete movie
+- ✅ Admin login
+- ✅ Add movie
+- ✅ View all movies
+- ✅ Search movie
+- ✅ Update movie details
+- ✅ Delete movie
 
 ### 3. Theatre & Show Management
 - [ ] Add theatre
