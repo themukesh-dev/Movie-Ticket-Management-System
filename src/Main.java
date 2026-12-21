@@ -20,6 +20,13 @@ class Main
         // mm.SearchMov();
         // mm.DeleteMov();
 
+        TheatreManagement obj = new TheatreManagement();
+        // obj.AddThea();
+        // obj.SearchThea();
+        // obj.ViewThea();
+        // obj.DelThea();
+        // obj.UpdateTheatre();
+
 
     }
     

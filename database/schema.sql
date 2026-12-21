@@ -31,5 +31,14 @@ CREATE TABLE movie (
     release_date DATE
 );
 
+CREATE TABLE theatre(
+    theatre_id INT AUTO_INCREMENT PRIMARY KEY,
+    theatre_name VARCHAR(100) NOT NULL,
+    location VARCHAR(500),
+    city VARCHAR(50)
+);
+ALTER TABLE theatre AUTO_INCREMENT=100;
+
+
 
 

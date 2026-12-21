@@ -1,6 +1,6 @@
 # Movie Ticket Management System
 
-A console-based Movie Ticket Management System developed using Java, JDBC and MySQL. The project manages movies, theatres, shows, seating arrangements and ticket bookings.
+A console-based Movie Ticket Management System developed using Java, JDBC and MySQL. The project manages users, movies, theatres, screens, shows, seating arrangements and ticket bookings.
 
 ## Technologies Used
 
@@ -26,23 +26,35 @@ A console-based Movie Ticket Management System developed using Java, JDBC and My
 - ✅ Update movie details
 - ✅ Delete movie
 
-### 3. Theatre & Show Management
-- [ ] Add theatre
-- [ ] Add screens
-- [ ] Set theatre location
+### 3. Theatre Management (Admin)
+- ✅ Add theatre
+- ✅ View all theatres
+- ✅ Search theatre
+- ✅ Update theatre details
+- ✅ Delete theatre
+
+### 4. Screen Management (Admin)
+- [ ] Add screens to theatres
+- [ ] View screens
+- [ ] Set screen capacity
+- [ ] Create seat layout
+
+### 5. Show Management (Admin)
 - [ ] Schedule movie shows
-- [ ] Set show timings
+- [ ] Set show date and time
 - [ ] Set ticket prices
 - [ ] View available shows
+- [ ] Search shows
+- [ ] Update show details
+- [ ] Delete shows
 
-### 4. Seat Management
-- [ ] Create seat layout
+### 6. Seat Management
 - [ ] View available seats
 - [ ] View booked seats
 - [ ] Select multiple seats
 - [ ] Calculate total ticket price
 
-### 5. Ticket Booking
+### 7. Ticket Booking
 - [ ] Select movie
 - [ ] Select theatre and location
 - [ ] Select show date and time
@@ -51,7 +63,6 @@ A console-based Movie Ticket Management System developed using Java, JDBC and My
 - [ ] Generate unique booking ID
 - [ ] Display ticket details
 - [ ] View booking history
-
 
 ## Project Status
 
