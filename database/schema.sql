@@ -39,6 +39,16 @@ CREATE TABLE theatre(
 );
 ALTER TABLE theatre AUTO_INCREMENT=100;
 
+CREATE TABLE screen (
+    screen_id INT AUTO_INCREMENT PRIMARY KEY,
+    theatre_id INT NOT NULL,
+    screen_number INT NOT NULL,
+    screen_name VARCHAR(100),
+    total_seats INT NOT NULL,
 
+    FOREIGN KEY (theatre_id) REFERENCES theatre(theatre_id),
+    UNIQUE (theatre_id, screen_number)
+);
+ALTER TABLE screen AUTO_INCREMENT=100;
 
 

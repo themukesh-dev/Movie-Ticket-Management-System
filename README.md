@@ -34,10 +34,12 @@ A console-based Movie Ticket Management System developed using Java, JDBC and My
 - ✅ Delete theatre
 
 ### 4. Screen Management (Admin)
-- [ ] Add screens to theatres
-- [ ] View screens
-- [ ] Set screen capacity
-- [ ] Create seat layout
+- ✅ Add screens to theatres
+- ✅ View screens
+- ✅ Set screen capacity 
+- ✅ Update screen details
+- ✅ Delete screen
+
 
 ### 5. Show Management (Admin)
 - [ ] Schedule movie shows
@@ -50,6 +52,7 @@ A console-based Movie Ticket Management System developed using Java, JDBC and My
 
 ### 6. Seat Management
 - [ ] View available seats
+- [ ] Create seat layout
 - [ ] View booked seats
 - [ ] Select multiple seats
 - [ ] Calculate total ticket price

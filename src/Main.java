@@ -27,6 +27,12 @@ class Main
         // obj.DelThea();
         // obj.UpdateTheatre();
 
+        ScreenManagement sm = new ScreenManagement();
+        sm.AddScreen();
+        sm.ViewScreen();
+        sm.UpdateScreen();
+        sm.DelScr();
+
 
     }
     
