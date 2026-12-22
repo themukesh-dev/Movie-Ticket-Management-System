@@ -25,8 +25,9 @@ class ScreenManagement
       System.out.println("==========Add Screen==========");
       System.out.print("Enter screen number:-");
       snum = sc.nextInt();
+      sc.nextLine();
       System.out.print("Enter screen name:- ");
-      sname = sc.next();
+      sname = sc.nextLine();
       System.out.print("Enter total seating capacity:-");
       scap = sc.nextInt();
       obc.AddScreen(id, snum, sname, scap);

@@ -28,10 +28,19 @@ class Main
         // obj.UpdateTheatre();
 
         ScreenManagement sm = new ScreenManagement();
-        sm.AddScreen();
-        sm.ViewScreen();
-        sm.UpdateScreen();
-        sm.DelScr();
+        // sm.AddScreen();
+        // sm.ViewScreen();
+        // sm.UpdateScreen();
+        // sm.DelScr();
+
+        ShowManagement SM = new ShowManagement();
+        // SM.AddShow();
+        // SM.viewShow();
+        // SM.SearchShow();
+        // SM.updateShow();
+        // SM.DelShow();
+
+
 
 
     }

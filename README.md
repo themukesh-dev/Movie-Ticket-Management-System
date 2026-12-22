@@ -42,13 +42,13 @@ A console-based Movie Ticket Management System developed using Java, JDBC and My
 
 
 ### 5. Show Management (Admin)
-- [ ] Schedule movie shows
-- [ ] Set show date and time
-- [ ] Set ticket prices
-- [ ] View available shows
-- [ ] Search shows
-- [ ] Update show details
-- [ ] Delete shows
+- ✅ Schedule movie shows
+- ✅ Set show date and time
+- ✅ Set ticket prices
+- ✅ View available shows
+- ✅ Search shows
+- ✅ Update show details
+- ✅ Delete shows
 
 ### 6. Seat Management
 - [ ] View available seats

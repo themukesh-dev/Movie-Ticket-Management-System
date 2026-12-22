@@ -51,4 +51,17 @@ CREATE TABLE screen (
 );
 ALTER TABLE screen AUTO_INCREMENT=100;
 
+CREATE TABLE shows (
+    show_id INT AUTO_INCREMENT PRIMARY KEY,
+    movie_id INT NOT NULL,
+    screen_id INT NOT NULL,
+    show_date DATE NOT NULL,
+    show_time TIME NOT NULL,
+    ticket_price DECIMAL(8,2) NOT NULL,
+
+    FOREIGN KEY (movie_id) REFERENCES movie(movie_id),
+    FOREIGN KEY (screen_id) REFERENCES screen(screen_id)
+);
+ALTER TABLE shows AUTO_INCREMENT=100;
+
 
