@@ -40,6 +40,11 @@ class Main
         // SM.updateShow();
         // SM.DelShow();
 
+        SeatManagement SMM = new SeatManagement();
+        // SMM.seatlay();
+        // SMM.viewAval();
+         SMM.viewlay();
+
 
 
 

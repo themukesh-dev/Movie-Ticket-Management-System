@@ -64,4 +64,28 @@ CREATE TABLE shows (
 );
 ALTER TABLE shows AUTO_INCREMENT=100;
 
+CREATE TABLE seat (
+    seat_id INT AUTO_INCREMENT PRIMARY KEY,
+    screen_id INT NOT NULL,
+    row_name VARCHAR(5) NOT NULL,
+    seat_number INT NOT NULL,
+    seat_type ENUM('Regular', 'Premium', 'Recliner') DEFAULT 'Regular',
+
+    FOREIGN KEY (screen_id) REFERENCES screen(screen_id),
+    UNIQUE (screen_id, row_name, seat_number)
+);
+ALTER TABLE seat AUTO_INCREMENT=1000;
+
+CREATE TABLE show_seat (
+    show_seat_id INT AUTO_INCREMENT PRIMARY KEY,
+    show_id INT NOT NULL,
+    seat_id INT NOT NULL,
+    booking_status ENUM('Available', 'Booked') DEFAULT 'Available',
+
+    FOREIGN KEY (show_id) REFERENCES shows(show_id),
+    FOREIGN KEY (seat_id) REFERENCES seat(seat_id),
+
+    UNIQUE (show_id, seat_id)
+);
+
 

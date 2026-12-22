@@ -29,7 +29,7 @@ class TheatreDAO
 
         if(rs.next())
         {
-            System.out.printf("%-10s %-25s %-35s %-15s%n",
+        System.out.printf("%-10s %-25s %-35s %-15s%n",
         "ID", "Theatre Name", "Location", "City");
         System.out.println("--------------------------------------------------------------------------------");
         System.out.printf("%-10d %-25s %-35s %-15s%n",
@@ -95,6 +95,24 @@ class TheatreDAO
         else
             System.out.println("Failed to update theatre");
 
+    }
+
+    public void onlythea() throws SQLException
+    {
+        Connection con = DbConnection.getConnection();
+        String sql = "SELECT * FROM theatre;";
+        PreparedStatement ps = con.prepareStatement(sql);
+        ResultSet rs = ps.executeQuery();
+
+        while(rs.next())
+        {
+           System.out.printf("%-10s %-25s%n",
+        "ID", "Theatre Name");
+        System.out.println("-----------------------------");
+        System.out.printf("%-10d %-25s%n",
+            rs.getInt("theatre_id"),
+            rs.getString("theatre_name"));
+        }
     }
 
 

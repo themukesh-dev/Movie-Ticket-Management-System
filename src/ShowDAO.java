@@ -1,11 +1,13 @@
 import java.sql.*;
-class ShowDAO
+
+
+public class ShowDAO
 {
     public void AddShow(int movid,int sid,String sdate,String stime,int stp) throws SQLException
     {
         Connection con = DbConnection.getConnection();
         String sql = "INSERT INTO shows (movie_id,screen_id,show_date,show_time,ticket_price) VALUES(?,?,?,?,?);";
-        PreparedStatement ps = con.prepareStatement(sql);
+        PreparedStatement ps = con.prepareStatement(sql,Statement.RETURN_GENERATED_KEYS);
         ps.setInt(1, movid);
         ps.setInt(2, sid);
         ps.setString(3, sdate);
@@ -19,6 +21,26 @@ class ShowDAO
         }
         else
             System.out.println("Failed to add show");
+
+        ResultSet rs = ps.getGeneratedKeys();
+
+        int show_id=0;
+        if(rs.next())
+        {
+            show_id=rs.getInt(1);
+        }
+
+        String sql1="""
+        INSERT INTO show_seat(show_id,seat_id)
+        SELECT ?,seat_id
+        FROM seat
+        WHERE screen_id=?;
+        """;
+        PreparedStatement ps1 = con.prepareStatement(sql1);
+        ps1.setInt(1, show_id);
+        ps1.setInt(2, sid);
+        ps1.executeQuery();
+
     }
 
     public void viewShow(int movid) throws SQLException
@@ -210,4 +232,52 @@ class ShowDAO
             System.out.println("Failed to delete show");
     }
     
+    public void showOnId(int sid) throws SQLException
+    {
+        Connection con = DbConnection.getConnection();
+        String sql = """
+                    SELECT s.show_id,m.movie_name,s.screen_id,s.show_date,s.show_time,s.ticket_price
+                    FROM shows s
+                    JOIN movie m
+                    ON s.movie_id=m.movie_id
+                    WHERE s.screen_id=?;
+                    """;
+
+        PreparedStatement ps = con.prepareStatement(sql);
+        ps.setInt(1, sid);
+        ResultSet rs = ps.executeQuery();
+
+        System.out.printf("%-10s %-20s %-12s %-15s %-15s %-12s%n",
+        "Show ID", "Movie Name", "Screen ID", "Show Date", "Show Time", "Ticket Price");
+
+        System.out.println("------------------------------------------------------------------------------------------");
+
+        while (rs.next()) 
+            {
+                System.out.printf("%-10d %-20s %-12d %-15s %-15s %-12s%n",
+                    rs.getInt("show_id"),
+                    rs.getString("movie_name"),
+                    rs.getInt("screen_id"),
+                    rs.getDate("show_date"),
+                    rs.getTime("show_time"),
+                    rs.getBigDecimal("ticket_price"));
+            }
+
+    }
+
+    public void setSeat() throws SQLException
+    {
+        Connection con = DbConnection.getConnection();
+        String sql1="""
+        INSERT INTO show_seat(show_id,seat_id)
+        SELECT ?,seat_id
+        FROM seat
+        WHERE screen_id=?;
+        """;
+        PreparedStatement ps = con.prepareStatement(sql1);
+
+
+    }
 }
+
+

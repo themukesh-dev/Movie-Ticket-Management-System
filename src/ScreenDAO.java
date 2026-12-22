@@ -76,4 +76,26 @@ class ScreenDAO
         else
             System.out.println("Failed to delete screen");
     }
+
+    public void onlyScr(int id) throws SQLException
+    {
+        Connection con = DbConnection.getConnection();
+        String sql = "SELECT * FROM screen WHERE theatre_id=?;";
+        PreparedStatement ps = con.prepareStatement(sql);
+        ps.setInt(1, id);
+        ResultSet rs = ps.executeQuery();
+        System.out.printf("%-10s %-20s %-15s%n",
+        "Screen ID", "Screen Name","Total Seats");
+
+        System.out.println("-------------------------------------------------");
+
+        while (rs.next()) 
+            {
+        System.out.printf("%-10d %-20s %-15s%n ",
+            rs.getInt("screen_id"),
+            rs.getString("screen_name"),
+            rs.getString("total_seats")
+            );
+            }
+    }
 }

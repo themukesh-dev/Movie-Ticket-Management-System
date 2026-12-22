@@ -51,11 +51,11 @@ A console-based Movie Ticket Management System developed using Java, JDBC and My
 - ✅ Delete shows
 
 ### 6. Seat Management
-- [ ] View available seats
-- [ ] Create seat layout
-- [ ] View booked seats
-- [ ] Select multiple seats
-- [ ] Calculate total ticket price
+- ✅ View available seats
+- ✅ Create seat layout
+- ✅ View booked seats
+- ✅ View seat layout
+
 
 ### 7. Ticket Booking
 - [ ] Select movie
