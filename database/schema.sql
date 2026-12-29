@@ -88,4 +88,23 @@ CREATE TABLE show_seat (
     UNIQUE (show_id, seat_id)
 );
 
+CREATE TABLE booking (
+    booking_id INT AUTO_INCREMENT PRIMARY KEY,
+    user_id INT NOT NULL,
+    show_id INT NOT NULL,
+    booking_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    total_amount DECIMAL(10,2) NOT NULL,
+    FOREIGN KEY (user_id) REFERENCES user(user_id),
+    FOREIGN KEY (show_id) REFERENCES shows(show_id)
+);
+
+CREATE TABLE booking_seat (
+    booking_seat_id INT AUTO_INCREMENT PRIMARY KEY,
+    booking_id INT NOT NULL,
+    show_seat_id INT NOT NULL,
+    FOREIGN KEY (booking_id) REFERENCES booking(booking_id),
+    FOREIGN KEY (show_seat_id) REFERENCES show_seat(show_seat_id),
+    UNIQUE (show_seat_id)
+);
+
 

@@ -58,14 +58,14 @@ A console-based Movie Ticket Management System developed using Java, JDBC and My
 
 
 ### 7. Ticket Booking
-- [ ] Select movie
-- [ ] Select theatre and location
-- [ ] Select show date and time
-- [ ] Select seats
-- [ ] Confirm booking
-- [ ] Generate unique booking ID
-- [ ] Display ticket details
-- [ ] View booking history
+- ✅ Select movie
+- ✅Select theatre and location
+- ✅ Select show date and time
+- ✅ Select seats
+- ✅ Confirm booking
+- ✅ Generate unique booking ID
+- ✅ Display ticket details
+- ✅ View booking history
 
 ## Project Status
 

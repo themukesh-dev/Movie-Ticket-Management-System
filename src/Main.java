@@ -43,13 +43,15 @@ class Main
         SeatManagement SMM = new SeatManagement();
         // SMM.seatlay();
         // SMM.viewAval();
-         SMM.viewlay();
+        // SMM.viewlay();
 
+        TicketBooking tb = new TicketBooking();
+        // tb.ticketbook();
+        // tb.DisplayTic();
+        // tb.BookHis();
 
 
 
     }
     
 }
-//javac -cp "lib/*" -d out src/*.java
-//java -cp "out;lib/*" Main
