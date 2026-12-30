@@ -13,13 +13,10 @@ class MovieManagement
     String lang;
     String date;
     int id;
-
-
-
     Scanner sc = new Scanner(System.in);
     MovieDAO obj = new MovieDAO();
 
-    public void LoginAdmin() throws SQLException
+    public boolean LoginAdmin() throws SQLException
     {
         System.out.println("==========Admin Login==========");
         System.out.print("Enter username:- ");
@@ -27,7 +24,7 @@ class MovieManagement
         System.out.print("Enter password:- ");
         pass = sc.next();
         
-        obj.LoginAdmin(userName, pass);
+        return obj.LoginAdmin(userName, pass);
     }
 
     public void movieAdd() throws SQLException
@@ -42,7 +39,7 @@ class MovieManagement
         System.out.print("Enter movie languages:- ");
         lang = sc.nextLine();
         System.out.print("Enter release date(dd-MM-yyyy):- ");
-        date= sc.next();
+        date= sc.nextLine();        
         DateTimeFormatter formater = DateTimeFormatter.ofPattern("dd-MM-yyyy");
         LocalDate releasDate = LocalDate.parse(date,formater);
 
@@ -52,6 +49,7 @@ class MovieManagement
     public void disMov() throws SQLException
     {
         System.out.println("==========Movie Catalogue==========");
+        System.out.println();
         obj.disMov();
     }
 

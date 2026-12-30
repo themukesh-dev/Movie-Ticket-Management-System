@@ -50,7 +50,7 @@ A console-based Movie Ticket Management System developed using Java, JDBC and My
 - ✅ Update show details
 - ✅ Delete shows
 
-### 6. Seat Management
+### 6. Seat Management(Admin)
 - ✅ View available seats
 - ✅ Create seat layout
 - ✅ View booked seats

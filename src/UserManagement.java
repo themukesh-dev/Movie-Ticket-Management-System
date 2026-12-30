@@ -40,16 +40,15 @@ public class UserManagement
 
     }
 
-    public void Login() throws SQLException
+    public boolean Login() throws SQLException
     {
         System.out.println("==========User Login==========");
         System.out.print("Enter username:- ");
         userName = sc.next();
         System.out.print("Enter password:- ");
         pass = sc.next();
-
+        return obj.Login(userName, pass);
         
-        obj.Login(userName, pass);
     }
     
     public void UpdateUser() throws SQLException

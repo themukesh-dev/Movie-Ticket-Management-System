@@ -83,7 +83,9 @@ class TicketBooking
     {
         System.out.print("Enter your BookingID:-");
         bookingid = sc.nextInt();
+        System.out.println();
         System.out.println("==========Ticket Details==========");
+        System.out.println();
         td.DisplayTic(bookingid);
 
     }
@@ -94,6 +96,7 @@ class TicketBooking
         username = sc.next();
         System.out.println();
         System.out.println("==========Booking History==========");
+        System.out.println();
         td.BookHis(username);
     }
 

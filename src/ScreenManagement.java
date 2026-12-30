@@ -14,6 +14,7 @@ class ScreenManagement
    {
       System.out.println("==========Available Theatres==========");
       obj.ViewThea();
+      System.out.println();
       System.out.print("Enter Theatre Id:- ");
       id = sc.nextInt();
       System.out.println();

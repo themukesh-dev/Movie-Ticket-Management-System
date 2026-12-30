@@ -3,7 +3,7 @@ import java.time.LocalDate;
 
 class MovieDAO 
 {
-    public void LoginAdmin(String userName,String pass) throws SQLException
+    public boolean LoginAdmin(String userName,String pass) throws SQLException
     {
         Connection con = DbConnection.getConnection();
         String sql = "SELECT userName FROM admin WHERE userName=? AND passWord=?;";
@@ -16,10 +16,12 @@ class MovieDAO
         {
             System.out.println("Login Successful");
             System.out.println("Logged in as "+rs.getString("userName"));
+            return true;
         }
         else
         {
             System.out.println("INVALID CREDENTIALS");
+            return false;
         }
     }
     
@@ -55,7 +57,7 @@ class MovieDAO
         System.out.printf("%-5s %-20s %-20s %-15s %-15s%n",
         "ID", "Movie Name", "Director", "Language","Genre");
         System.out.println("----------------------------------------------------------------------------");
-        if(rs.next())
+        while(rs.next())
         {
             System.out.printf("%-5d %-20s %-20s %-15s %-15s%n",
             rs.getInt("movie_id"),

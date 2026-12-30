@@ -4,7 +4,6 @@ import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 
-import com.mysql.cj.protocol.ResultsetRow;
 class TicketDAO 
 {
     public void showthea(int movid) throws SQLException

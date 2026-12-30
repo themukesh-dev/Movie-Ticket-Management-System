@@ -64,7 +64,7 @@ public class UserDAO
         }
     }
 
-    public void Login(String userName,String pass) throws SQLException
+    public boolean Login(String userName,String pass) throws SQLException
     {
         Connection con = DbConnection.getConnection(); 
         String sql = "SELECT userName FROM user WHERE userName=? AND passWord=?;";
@@ -77,11 +77,14 @@ public class UserDAO
         {
             System.out.println("Login Successful");
             System.out.println("Logged in as "+rs.getString("userName"));
+            return true;
         }
         else
         {
             System.out.println("INVALID CREDENTIALS");
+            return false;
         }
+        
     }
 
     public void UpdateUser(String WUpdate,String update,String userName) throws SQLException
