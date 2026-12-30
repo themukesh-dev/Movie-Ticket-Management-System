@@ -48,12 +48,6 @@ class MovieManagement
         System.out.print("Enter release date(yyyy-MM-dd):- ");
         date= sc.nextLine();   
         
-        System.out.println("Movie: [" + movie + "]");
-System.out.println("Director: [" + dir + "]");
-System.out.println("Genre: [" + genre + "]");
-System.out.println("Language: [" + lang + "]");
-System.out.println("Date: [" + date + "]");
-        
 
         obj.addMovie(movie,dir,genre,lang,date);
     }
