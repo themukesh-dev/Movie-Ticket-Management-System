@@ -5,7 +5,8 @@ import java.sql.*;
 
 class TicketBooking 
 {
-    MovieManagement mm = new MovieManagement();
+    Scanner sc = new Scanner(System.in);
+    MovieManagement mm = new MovieManagement(sc);
     TicketDAO td = new TicketDAO();
     SeatDAO SD = new SeatDAO();
     int movid;
@@ -14,7 +15,7 @@ class TicketBooking
     int bookingid;
     String username;
     BigDecimal ticketbook;
-    Scanner sc = new Scanner(System.in);
+    
 
     public void ticketbook() throws SQLException
     {

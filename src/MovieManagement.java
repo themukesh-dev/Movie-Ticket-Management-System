@@ -1,7 +1,5 @@
 import java.sql.*;
 import java.util.Scanner;
-import java.time.LocalDate;
-import java.time.format.DateTimeFormatter;
 class MovieManagement 
 {
    
@@ -13,7 +11,11 @@ class MovieManagement
     String lang;
     String date;
     int id;
-    Scanner sc = new Scanner(System.in);
+    Scanner sc;
+    public MovieManagement(Scanner sc)
+    {
+        this.sc = sc;
+    }
     MovieDAO obj = new MovieDAO();
 
     public boolean LoginAdmin() throws SQLException
@@ -32,18 +34,28 @@ class MovieManagement
         System.out.println("==========Add Movie==========");
         System.out.print("Enter movie name:-");
         movie = sc.nextLine();
+        
         System.out.print("Enter director name:-");
         dir=sc.nextLine();
+        
         System.out.print("Enter genre:- ");
         genre = sc.nextLine();
+        
         System.out.print("Enter movie languages:- ");
         lang = sc.nextLine();
-        System.out.print("Enter release date(dd-MM-yyyy):- ");
-        date= sc.nextLine();        
-        DateTimeFormatter formater = DateTimeFormatter.ofPattern("dd-MM-yyyy");
-        LocalDate releasDate = LocalDate.parse(date,formater);
+        
+        
+        System.out.print("Enter release date(yyyy-MM-dd):- ");
+        date= sc.nextLine();   
+        
+        System.out.println("Movie: [" + movie + "]");
+System.out.println("Director: [" + dir + "]");
+System.out.println("Genre: [" + genre + "]");
+System.out.println("Language: [" + lang + "]");
+System.out.println("Date: [" + date + "]");
+        
 
-        obj.addMovie(movie,dir,genre,lang,releasDate);
+        obj.addMovie(movie,dir,genre,lang,date);
     }
 
     public void disMov() throws SQLException

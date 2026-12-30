@@ -30,6 +30,8 @@ public class ShowDAO
             show_id=rs.getInt(1);
         }
 
+        
+
         String sql1="""
         INSERT INTO show_seat(show_id,seat_id)
         SELECT ?,seat_id
@@ -39,7 +41,7 @@ public class ShowDAO
         PreparedStatement ps1 = con.prepareStatement(sql1);
         ps1.setInt(1, show_id);
         ps1.setInt(2, sid);
-        ps1.executeQuery();
+        ps1.executeUpdate();
 
     }
 

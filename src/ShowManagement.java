@@ -8,7 +8,7 @@ class ShowManagement
     String stime; 
     int stp;
     Scanner sc = new Scanner(System.in);
-    MovieManagement mm = new MovieManagement();
+    MovieManagement mm = new MovieManagement(sc);
     ScreenManagement sm = new ScreenManagement();
     ShowDAO obj = new ShowDAO();
 

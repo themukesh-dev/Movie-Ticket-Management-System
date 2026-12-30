@@ -1,85 +1,55 @@
-# Movie Ticket Management System
+# 🎬 Movie Ticket Management System
 
-A console-based Movie Ticket Management System developed using Java, JDBC and MySQL. The project manages users, movies, theatres, screens, shows, seating arrangements and ticket bookings.
+A console-based Movie Ticket Management System built using Java, JDBC, and MySQL to practise database connectivity, SQL operations, and application development.
 
-## Technologies Used
-
-- Java 25
-- MySQL 8
-- JDBC
-
-## Features & Progress
+## Features
 
 ### 1. User Management
-- ✅ Register user
-- ✅ Generate unique user ID
-- ✅ Login
-- ✅ View user details
-- ✅ Update user details
-- ✅ Delete user
+- User registration and login
+- Generate unique user IDs
+- View, update, and delete user accounts
 
-### 2. Movie Management (Admin)
-- ✅ Admin login
-- ✅ Add movie
-- ✅ View all movies
-- ✅ Search movie
-- ✅ Update movie details
-- ✅ Delete movie
+### 2. Admin Management
+- Admin login
+- Manage movies, theatres, screens, and shows
 
-### 3. Theatre Management (Admin)
-- ✅ Add theatre
-- ✅ View all theatres
-- ✅ Search theatre
-- ✅ Update theatre details
-- ✅ Delete theatre
+### 3. Movie & Theatre Management
+- Add, view, search, update, and delete movies
+- Manage theatres and screens
+- Schedule and manage movie shows
 
-### 4. Screen Management (Admin)
-- ✅ Add screens to theatres
-- ✅ View screens
-- ✅ Set screen capacity 
-- ✅ Update screen details
-- ✅ Delete screen
+### 4. Seat Management
+- Generate seat layouts based on screen capacity
+- View seat availability for individual shows
+- Track booked and available seats
 
+### 5. Ticket Booking
+- Book multiple seats
+- Calculate total ticket amount
+- Generate booking IDs
+- View ticket details and booking history
 
-### 5. Show Management (Admin)
-- ✅ Schedule movie shows
-- ✅ Set show date and time
-- ✅ Set ticket prices
-- ✅ View available shows
-- ✅ Search shows
-- ✅ Update show details
-- ✅ Delete shows
+## Tech Stack
 
-### 6. Seat Management(Admin)
-- ✅ View available seats
-- ✅ Create seat layout
-- ✅ View booked seats
-- ✅ View seat layout
+- Java 25 ☕
+- MySQL 8
+- JDBC
+- MySQL Connector/J
+- dotenv-java
 
+## Concepts Practised
 
-### 7. Ticket Booking
-- ✅ Select movie
-- ✅Select theatre and location
-- ✅ Select show date and time
-- ✅ Select seats
-- ✅ Confirm booking
-- ✅ Generate unique booking ID
-- ✅ Display ticket details
-- ✅ View booking history
+- Object-Oriented Programming
+- ArrayList and Exception Handling
+- JDBC and PreparedStatement
+- SQL CRUD Operations
+- Joins and Subqueries
+- Relational Database Design
 
-## Project Status
+## What I Learned
 
-Currently under development.
+Building this project strengthened my understanding of JDBC, MySQL, and how Java applications handle real-world data. Implementing seat management and ticket booking taught me how to manage relationships between multiple tables, write complex SQL queries, and maintain data consistency.
 
-Progress will be updated as each feature is implemented and tested.
+It also improved my problem-solving and debugging skills through hands-on development.
 
-## Learning Objectives
-
-- Apply Java OOP concepts.
-- Understand JDBC connectivity.
-- Perform SQL CRUD operations.
-- Design relational databases.
-- Implement database relationships and constraints.
-- Understand database transactions.
-- Handle database exceptions.
-- Develop practical backend programming skills.
+Still learning, building, and improving one project at a time.

@@ -4,7 +4,7 @@ class Main
 {
     Scanner sc = new Scanner(System.in);
     UserManagement UM = new UserManagement();
-    MovieManagement MM = new MovieManagement();
+    MovieManagement MM = new MovieManagement(sc);
     ShowManagement SM = new ShowManagement();
     ScreenManagement SMM = new ScreenManagement();
     TicketBooking TB = new TicketBooking();
@@ -207,6 +207,7 @@ class Main
         System.out.print("Enter your choice:-");
         moviechoice = sc.nextInt();
         sc.nextLine();
+    
         System.out.println();
 
         switch (moviechoice) 

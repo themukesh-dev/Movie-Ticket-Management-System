@@ -1,5 +1,5 @@
 import java.sql.*;
-import java.time.LocalDate;
+
 
 class MovieDAO 
 {
@@ -25,7 +25,7 @@ class MovieDAO
         }
     }
     
-    public void addMovie(String movie,String dir,String genre,String lang,LocalDate releDate ) throws SQLException
+    public void addMovie(String movie,String dir,String genre,String lang,String date ) throws SQLException
     {
         Connection con = DbConnection.getConnection();
         String sql = "INSERT INTO movie(movie_name,director_name,genre,language,release_date) VALUES(?,?,?,?,?);";
@@ -34,7 +34,7 @@ class MovieDAO
         ps.setString(2, dir);
         ps.setString(3, genre);
         ps.setString(4, lang);
-        ps.setObject(5, releDate);
+        ps.setObject(5, date);
 
         int r = ps.executeUpdate();
 
